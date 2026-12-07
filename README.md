@@ -5,10 +5,12 @@ Open, CC BY 4.0 dataset of verified 2026–2027 Singapore HDB Build-To-Order (BT
 **Live interactive tables & full guides:**
 - **2026 & 2027 Singapore BTO Market Rates (Unit Price Guide):** https://www.btopackage.sg/price-guide
 - **Real Anonymised Late-2026 Singapore BTO Contract Breakdowns ($35K–$81K):** https://www.btopackage.sg/real-bto-costs
-- **3-Room BTO Packages Comparison:** https://www.btopackage.sg/packages/3-room
-- **4-Room BTO Packages Comparison:** https://www.btopackage.sg/packages/4-room
-- **5-Room BTO Packages Comparison:** https://www.btopackage.sg/packages/5-room
-- **Main Directory:** https://www.btopackage.sg/
+- **HDB OCS-In vs OCS-Out Cost Comparison (2026–2027):** https://www.btopackage.sg/ocs-guide
+- **30-Item Singapore HDB BTO Defect Check Checklist:** https://www.btopackage.sg/bto-defect-check
+- **Singapore BTO Electrical Cost & Point Planner:** https://www.btopackage.sg/electrical-cost
+- **Singapore HDB BTO Renovation Timeline & Permit Rules:** https://www.btopackage.sg/bto-renovation-timeline
+- **3-Room / 4-Room / 5-Room BTO Packages:** https://www.btopackage.sg/packages/3-room · https://www.btopackage.sg/packages/4-room · https://www.btopackage.sg/packages/5-room
+- **HDB-Licensed Firm Directory & Main Site:** https://www.btopackage.sg/directory · https://www.btopackage.sg/
 
 ---
 
@@ -19,6 +21,7 @@ Open, CC BY 4.0 dataset of verified 2026–2027 Singapore HDB Build-To-Order (BT
 | `sg-bto-rates-2026-2027.csv` | 56 | Unit rates across Carpentry, Countertops, Flooring, Bathroom Tiling, False Ceiling, Glass & Doors, Painting, Electrical Points (16 items), Hacking/Prelims, and Custom Upgrades |
 | `sg-bto-real-contracts-2026.csv` | 15 | Trade-by-trade anonymised cost breakdowns from 3 real late-2026 Singapore 4-Room & 5-Room BTO contracts ($35,365, $60,560, and $81,385) |
 | `sg-bto-packages-comparison-2026.csv` | 12 | Apples-to-apples scope comparison across 3-Room, 4-Room, and 5-Room Singapore BTO packages (Woodates Design & Build, Earth Interior Design, Project Direct) + 2026 Qanvast/MoneySmart averages |
+| `sg-bto-defect-checklist.csv` | 30 | Room-by-room Singapore HDB BTO key-collection defect inspection checklist covering hollow tiles, ponding tests, windows, plumbing, electrical sockets, and HDB 1-year DLP priority levels |
 
 ---
 
